@@ -1,1 +1,1 @@
-Welcome to the snoboardExporter wiki!
+Welcome to the SNOBoard wiki!
